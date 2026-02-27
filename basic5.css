@@ -1,0 +1,29 @@
+body{
+    background-color: antiquewhite;
+    
+}
+*{
+    margin:0 ;
+    padding: 0;
+}
+nav{
+    background-color: aqua;
+}
+nav ul{
+    display: flex;
+
+}
+li{
+    list-style-type:none ;
+    padding: 0 40px;
+}
+table{
+    background-color: blueviolet;
+    margin: 19px;
+    padding: 20px;
+}
+tr{
+    background-color: brown;
+    padding:  19px;
+    margin: 19px;
+}
